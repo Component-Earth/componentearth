@@ -99,6 +99,28 @@
                     "prefix_name": 0
                 },
                 {
+                    "key": "field_6b328fa014658",
+                    "label": "Custom Heading",
+                    "name": "custom_heading",
+                    "aria-label": "",
+                    "type": "clone",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "clone": [
+                        "group_680bba7ebf386"
+                    ],
+                    "display": "seamless",
+                    "layout": "block",
+                    "prefix_label": 0,
+                    "prefix_name": 0
+                },
+                {
                     "key": "field_69ba180788275",
                     "label": "Content",
                     "name": "",
@@ -212,5 +234,7 @@
     "description": "",
     "show_in_rest": 0,
     "display_title": "",
-    "modified": 1774364507
+    "enable_acf_abilities": 1,
+    "ai_description": "",
+    "modified": 1798475709
 }
