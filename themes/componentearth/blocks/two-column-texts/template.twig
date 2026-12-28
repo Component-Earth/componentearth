@@ -13,9 +13,15 @@
             <div class="flex flex-col items-start gap-sm">
                 
                 {% if fields.heading %}
-                    <{{ fields.heading.type }} class="2xl:w-[36.6875rem] lg:w-1/2 w-full leading-[90%] text-[var(--theme-color-dark)] font-tertiary-700 [&_p]:!~text-[2.625rem]/[5.15625rem] [&_p]:leading-none [&_strong]:bg-[#FABC6F] [&_strong]:p-[0.25rem] [&_strong]:font-normal [&_strong]:text-primary-dark max-lg:text-left">
-                        {{ fields.heading.value }}
-                    </{{ fields.heading.type }}>
+                    {% set custom_heading = fields.heading %}
+
+                    {% include 'components/heading.twig' with {
+                        'class' : "2xl:w-[36.6875rem] lg:w-1/2 w-full leading-[90%] text-[var(--theme-color-dark)] font-tertiary-700 [&_p]:!~text-[2.625rem]/[5.15625rem] [&_p]:leading-none [&_strong]:bg-[#FABC6F] [&_strong]:p-[0.25rem] [&_strong]:font-normal [&_strong]:text-primary-dark max-lg:text-left",
+                        'value': custom_heading.value, 
+                        'type': custom_heading.type == 'default' ? 'h1' : custom_heading.type,
+                        'has_custom_style': custom_heading.has_custom_style,
+                        'style': custom_heading.style
+                    } %}    
                 {% endif %}
 
 
