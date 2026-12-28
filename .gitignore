@@ -1,6 +1,8 @@
 /private/vendor
 
 /themes/componentearth/node_modules
+/themes/twentytwentyfive
 
+/cache
 /plugins
 /uploads
